@@ -1,0 +1,17 @@
+# 忽略测试输出文件
+output/
+*.vcd
+*.log
+*.out
+
+# 忽略编译产物
+lns_madam_mac_tb
+lns_mac_*
+*.vvp
+
+# 忽略临时文件
+*.swp
+*.swo
+*~
+.DS_Store
+

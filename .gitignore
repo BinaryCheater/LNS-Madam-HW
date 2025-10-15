@@ -1,0 +1,102 @@
+# Verilog/SystemVerilog 仿真输出文件
+*.vcd
+*.vvp
+*.out
+*.log
+*.dump
+*.vpd
+*.fsdb
+*.wlf
+*.vstf
+
+# 测试输出目录
+testcase/output/test_logs/
+testcase/output/*.vcd
+testcase/output/*.vvp
+testcase/output/*.out
+
+# 编译生成的文件
+*.o
+*.so
+*.a
+*.exe
+work/
+transcript
+vsim.wlf
+*.bak
+*~
+
+# Icarus Verilog
+*.vvp
+iverilog.log
+
+# ModelSim/QuestaSim
+work/
+*.mti
+*.mpf
+modelsim.ini
+transcript
+vsim_stacktrace.vstf
+
+# Vivado/Xilinx
+*.jou
+*.log
+*.pb
+*.dcp
+*.bit
+*.bin
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.srcs/
+
+# Quartus/Intel
+*.qpf
+*.qsf
+*.rpt
+*.summary
+*.pin
+*.sof
+*.pof
+*.jdi
+*.stp
+db/
+incremental_db/
+output_files/
+simulation/
+
+# 操作系统文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE 配置文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python (如果有 Python 脚本)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# 临时文件
+*.tmp
+*.temp
+temp/
+tmp/
+
